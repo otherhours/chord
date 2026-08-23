@@ -102,9 +102,13 @@ final class AppState: ObservableObject {
     config: KarabinerConfig?,
     supplementalEntries: [SupplementalBindingEntry]
   ) {
-    browserBindings = BrowserShortcutCatalogue.menuBindings(
+    let firefoxZenBindings = BrowserShortcutCatalogue.menuBindings(
       forBundleIdentifier: bundleIdentifier
     )
+    let vivaldiBindings = VivaldiShortcutCatalogue.menuBindings(
+      forBundleIdentifier: bundleIdentifier
+    )
+    browserBindings = firefoxZenBindings + vivaldiBindings
 
     let karabinerBindings = config.map { BindingMatcher.bindings(for: bundleIdentifier, in: $0) } ?? []
     let supplementalBindings = SupplementalBindingMatcher.bindings(
