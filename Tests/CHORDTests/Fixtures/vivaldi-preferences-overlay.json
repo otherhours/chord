@@ -1,0 +1,27 @@
+{
+  "account_tracker_service_last_update": "fixture",
+  "profile": {
+    "name": "Default"
+  },
+  "vivaldi": {
+    "actions": [
+      {
+        "COMMAND_NEW_TAB": {
+          "shortcuts": ["shift+meta+t"]
+        },
+        "COMMAND_FIND_IN_PAGE": {
+          "shortcuts": ["ctrl+meta+f"]
+        },
+        "COMMAND_SHOW_QUICK_COMMANDS": {
+          "shortcuts": []
+        }
+      }
+    ],
+    "tabs": {
+      "ignore": true
+    }
+  },
+  "extensions": {
+    "settings": {}
+  }
+}

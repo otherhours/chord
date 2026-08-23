@@ -1,0 +1,75 @@
+{
+  "documentation": "test fixture — truncated prefs_definitions.json",
+  "vivaldi": {
+    "actions": {
+      "description": "Actions with shortcuts and gestures.",
+      "type": "list",
+      "default_mac": [
+        {
+          "COMMAND_NEW_TAB": {
+            "shortcuts": ["meta+t"],
+            "gestures": ["2"]
+          },
+          "COMMAND_CLOSE_TAB": {
+            "shortcuts": ["meta+w"],
+            "gestures": ["20"]
+          },
+          "COMMAND_TAB_REOPEN_RECENTLY_CLOSED": {
+            "shortcuts": ["shift+meta+t", "meta+z"]
+          },
+          "COMMAND_NEW_WINDOW": {
+            "shortcuts": ["meta+n"]
+          },
+          "COMMAND_NEW_PRIVATE_WINDOW": {
+            "shortcuts": ["shift+meta+n"]
+          },
+          "COMMAND_FOCUS_ADDRESSFIELD": {
+            "shortcuts": ["meta+l", "f8"]
+          },
+          "COMMAND_FOCUS_SEARCHFIELD": {
+            "shortcuts": ["meta+k"]
+          },
+          "COMMAND_PAGE_REFRESH": {
+            "shortcuts": ["meta+r", "f5"]
+          },
+          "COMMAND_FIND_IN_PAGE": {
+            "shortcuts": ["meta+f", "."]
+          },
+          "COMMAND_SHOW_QUICK_COMMANDS": {
+            "shortcuts": ["meta+e", "f2"]
+          },
+          "COMMAND_SHOW_HISTORY": {
+            "shortcuts": ["meta+y"]
+          },
+          "COMMAND_ADD_BOOKMARK": {
+            "shortcuts": ["meta+d"]
+          },
+          "COMMAND_SHOW_BOOKMARKS": {
+            "shortcuts": ["ctrl+meta+b"]
+          },
+          "COMMAND_PAGE_BACK": {
+            "shortcuts": ["backspace", "meta+left", "z"]
+          },
+          "COMMAND_PAGE_FORWARD": {
+            "shortcuts": ["meta+right", "x"]
+          },
+          "COMMAND_SHOW_KEYBOARDSHORTCUTS": {
+            "shortcuts": ["meta+f1"]
+          },
+          "COMMAND_DEVELOPER_TOOLS": {
+            "shortcuts": ["alt+meta+i", "f12"]
+          },
+          "COMMAND_TOGGLE_PANEL": {
+            "shortcuts": ["alt+meta+p", "f4"]
+          },
+          "COMMAND_CALENDAR_CREATE_EVENT": {
+            "shortcuts": ["c"]
+          },
+          "COMMAND_APPEND_SELECTION_TO_NOTE": {
+            "shortcuts": []
+          }
+        }
+      ]
+    }
+  }
+}
