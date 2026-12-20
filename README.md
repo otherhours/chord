@@ -80,7 +80,7 @@ Building from source requires Xcode (or the Swift toolchain).
 
 ### Install from a release DMG
 
-Pre-built DMGs are published on [GitHub Releases](https://github.com/hyugin/chord/releases). Chord is ad-hoc signed (no Apple Developer account): every release is a new binary hash, so macOS quarantines the download and treats it as an unknown app.
+Pre-built DMGs are published on [GitHub Releases](https://github.com/otherhours/chord/releases). Chord is ad-hoc signed (no Apple Developer account): every release is a new binary hash, so macOS quarantines the download and treats it as an unknown app.
 
 A double-clickable installer script does **not** help here — macOS shows the same “could not verify … free of malware” dialog for any executable you download (`.app` or `.command`). Clear quarantine from Terminal instead (commands you paste are not Gatekeeper-blocked the same way).
 
